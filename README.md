@@ -13,14 +13,14 @@ I'm practicing SQL concepts through queries, exercises, and real-world examples,
 ## Topics Covered
 
 - [x] Database and Table Creation
-- [ ] SQL Data Types
-- [ ] Constraints (PRIMARY KEY, NOT NULL, UNIQUE, CHECK, DEFAULT)
-- [ ] INSERT, UPDATE, DELETE
-- [ ] SELECT and WHERE
-- [ ] Comparison and Logical Operators
-- [ ] ORDER BY and LIMIT
-- [ ] Aggregate Functions
-- [ ] GROUP BY and HAVING
+- [x] SQL Data Types
+- [x] Constraints (PRIMARY KEY, NOT NULL, UNIQUE, CHECK, DEFAULT)
+- [x] INSERT, UPDATE, DELETE
+- [x] SELECT and WHERE
+- [x] Comparison and Logical Operators
+- [x] ORDER BY and LIMIT
+- [x] Aggregate Functions
+- [x] GROUP BY and HAVING
 - [ ] Joins
 - [ ] Subqueries
 - [ ] SQL Functions
